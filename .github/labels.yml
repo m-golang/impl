@@ -1,4 +1,4 @@
-# Labels for snip. Apply with: scripts/labels.sh
+# Labels for impl. Apply with: scripts/labels.sh
 # Kind of work: one per issue/PR.
 - {name: "type: bug", color: "d73a4a", description: "Something does not work as documented"}
 - {name: "type: feature", color: "0e8a16", description: "A new ability, or a change to one"}

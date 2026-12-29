@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Creates or updates snip's GitHub labels from .github/labels.yml.
+# Creates or updates impl's GitHub labels from .github/labels.yml.
 # Usage: scripts/labels.sh              (needs gh, logged in, inside the repo)
 #           scripts/labels.sh --dry-run (only prints the gh commands)
 set -euo pipefail

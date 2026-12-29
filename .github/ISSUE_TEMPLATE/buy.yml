@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in snip does not work as it should.
+description: Something in impl does not work as it should.
 title: "bug: "
 labels: ["type: bug"]
 body:
@@ -24,7 +24,7 @@ body:
       label: How to reproduce
       description: Exact commands or clicks, so the bug happens every time.
       placeholder: |
-        1. snipctl … (or curl …)
+        1. implctl … (or curl …)
         2. curl -i http://localhost:8080/Robotics+
         3. See 404
       render: shell
@@ -40,6 +40,6 @@ body:
     id: version
     attributes:
       label: Version or commit
-      description: "`snip -version`, a tag (v1.1.0) or a commit (git rev-parse --short HEAD)."
+      description: "`impl -version`, a tag (v1.1.0) or a commit (git rev-parse --short HEAD)."
     validations:
       required: true

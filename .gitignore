@@ -1,6 +1,6 @@
 # Binaries built with "go build" in the project root.
-/snip
-/snipctl
+/impl
+/implctl
 /dist/
 
 # Test and profile output.
@@ -10,7 +10,7 @@ coverage.*
 
 # Local secrets and settings. Never commit these.
 .env
-snip.conf
+impl.conf
 
 # Editor and OS files.
 .vscode/

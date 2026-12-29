@@ -1,5 +1,5 @@
 name: Feature
-description: A new ability for snip, or a change to an existing one.
+description: A new ability for impl, or a change to an existing one.
 title: "feat: "
 labels: ["type: feature"]
 body:
@@ -8,7 +8,7 @@ body:
     attributes:
       label: Why?
       description: Who needs this, and what problem does it solve? This is the most important box.
-      placeholder: Teachers want readable links like snip.uz/robotics for posters.
+      placeholder: Teachers want readable links like impl.uz/robotics for posters.
     validations:
       required: true
   - type: textarea
