@@ -1,0 +1,25 @@
+name: Decision (ADR)
+description: A big technical choice that needs an Architecture Decision Record.
+title: "adr: "
+labels: ["adr"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: The decision to make, as one question.
+      placeholder: How do we make short codes that are short, unique and not guessable?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: At least two, each with its main cost.
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: Facts and numbers
+      description: Measurements, limits, links to chapters or docs. Decisions without numbers age badly.

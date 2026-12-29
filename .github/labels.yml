@@ -1,0 +1,21 @@
+# Labels for snip. Apply with: scripts/labels.sh
+# Kind of work: one per issue/PR.
+- {name: "type: bug", color: "d73a4a", description: "Something does not work as documented"}
+- {name: "type: feature", color: "0e8a16", description: "A new ability, or a change to one"}
+- {name: "type: docs", color: "0075ca", description: "Documentation only"}
+- {name: "type: chore", color: "cfd3d7", description: "Tooling, CI, dependencies; no behaviour change"}
+- {name: "type: refactor", color: "c5def5", description: "Same behaviour, better code"}
+- {name: "type: perf", color: "fbca04", description: "Faster or smaller, measured"}
+- {name: "type: security", color: "b60205", description: "Fixes or hardens against an attack"}
+
+# Part of the code: one or more.
+- {name: "area: codes", color: "5319e7", description: "internal/codegen, aliases"}
+- {name: "area: store", color: "5319e7", description: "memory and PostgreSQL stores, migrations"}
+- {name: "area: cache", color: "5319e7", description: "in-process LRU and Redis"}
+- {name: "area: api", color: "5319e7", description: "internal/httpapi, the JSON API"}
+- {name: "area: web", color: "5319e7", description: "HTML pages, templates, QR images"}
+- {name: "area: analytics", color: "5319e7", description: "clicks, stats, visitors"}
+- {name: "area: ops", color: "5319e7", description: "config, metrics, deploy, CI, releases"}
+
+# Special.
+- {name: "adr", color: "000000", description: "Needs or changes an Architecture Decision Record"}

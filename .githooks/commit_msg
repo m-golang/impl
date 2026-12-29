@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Refuses commit messages that don't follow Conventional Commits 1.0.0:
+#    type(scope): summary        e.g. feat(api): add POST /api/v1/links
+# Install once per clone: git config core.hooksPath .githooks
+set -euo pipefail
+first=$(head -n1 "$1")
+# Messages git writes itself are fine.
+if [[ "$first" =~ ^(Merge|Revert\ \"|fixup!|squash!) ]]; then exit 0; fi
+types='feat|fix|docs|test|refactor|perf|chore|build|ci|style|revert'
+if [[ ! "$first" =~ ^($types)(\([a-z0-9-]+\))?!?:\ [^[:space:]] ]]; then
+    echo "commit-msg: \"$first\"" >&2
+    echo "commit-msg: want type(scope): summary, type one of: ${types//|/, }" >&2
+    exit 1
+fi
+if (( ${#first} > 72 )); then
+    echo "commit-msg: first line is ${#first} characters; keep it at 72 or less" >&2
+    exit 1
+fi

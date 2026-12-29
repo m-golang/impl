@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in snip does not work as it should.
+title: "bug: "
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: One or two sentences. What did you see?
+      placeholder: The preview page (/robotics+) answers 404 for an alias typed with capital letters.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: The same preview page as for /robotics+.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: Exact commands or clicks, so the bug happens every time.
+      placeholder: |
+        1. snipctl … (or curl …)
+        2. curl -i http://localhost:8080/Robotics+
+        3. See 404
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Real output
+      description: Paste the real answer, log lines or test failure. No screenshots of text.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: "`snip -version`, a tag (v1.1.0) or a commit (git rev-parse --short HEAD)."
+    validations:
+      required: true
