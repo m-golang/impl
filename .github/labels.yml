@@ -19,3 +19,5 @@
 
 # Special.
 - {name: "adr", color: "000000", description: "Needs or changes an Architecture Decision Record"}
+- {name: "found in book",
+ color: "f9d0c4", description: "A bug found while writing or testing a chapter"}

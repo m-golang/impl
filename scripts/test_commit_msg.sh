@@ -14,7 +14,7 @@ check ok "docs(adr): ADR-0003 codes from a shuffled counter"
 check ok "feat(store)!: links table keyed by code"
 check ok "chore: initial project setup"
 check ok 'Revert "feat(api): add POST /api/v1/links"'
-check refused "Chapter 12: clean layers"
+check refused "WIP: clean up the store layer"
 check refused "added stuff"
 check refused "feat: "
 check refused "Feat(api): capital type"
