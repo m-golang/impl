@@ -29,12 +29,12 @@ check() {
 
 # optional is like check, but a missing tool is not an error yet.
 optional() {
-    local name="$1" chapter="$2"
-    shift 2
+    local name="$1"
+    shift
     if command -v "$name" >/dev/null 2>&1; then
         show "$name" "ok" "$("$@" 2>&1 | head -n 1)"
     else
-        show "$name" "later" "not needed until Chapter $chapter"
+        show "$name" "later" "Please install $name to run the workshop exercises."
     fi
 }
 
@@ -60,7 +60,7 @@ echo
 if [ "$missing" -eq 0 ]; then
     echo "All required tools found. Your workshop is ready."
 else
-    echo "$missing required tool(s) missing. See Chapter 0"
+    echo "$missing required tool(s) missing. Please install them and run this script again."
     exit 1
 fi
 

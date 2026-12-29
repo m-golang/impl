@@ -1,0 +1,47 @@
+name: Feature
+description: A new ability for snip, or a change to an existing one.
+title: "feat: "
+labels: ["type: feature"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: Who needs this, and what problem does it solve? This is the most important box.
+      placeholder: Teachers want readable links like snip.uz/robotics for posters.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What will change?
+      description: What a user (or another program) will be able to do. Not the code yet.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A checklist. Each item must be checkable by a test or a command.
+      value: |
+        - [ ]
+        - [ ] Tests pass with -race; coverage stays ≥ 80%
+        - [ ] README / docs updated
+    validations:
+      required: true
+  - type: textarea
+    id: out
+    attributes:
+      label: Not in this issue
+      description: What you are deliberately leaving out (it keeps the PR small).
+  - type: dropdown
+    id: adr
+    attributes:
+      label: Does this need an ADR?
+      description: Yes if it is hard to undo, adds a dependency, or changes how data is stored.
+      options:
+        - "No"
+        - "Yes, a new ADR"
+        - "Yes, it changes an existing ADR"
+    validations:
+      required: true
